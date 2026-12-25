@@ -1,5 +1,5 @@
 import React from 'react'
-import { Menu, X, BookOpen, Users, Award, MessageSquare, GraduationCap, HelpCircle, Mail, Phone, MapPin, Facebook, Instagram, Youtube } from 'lucide-react';
+import { BookOpen, Users, Award, } from 'lucide-react';
 
 const index = () => {
     // return (
